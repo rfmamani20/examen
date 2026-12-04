@@ -1,0 +1,11 @@
+.formato2:hover {
+  opacity: 0.5;
+  filter: alpha(opacity=50);
+  transition: all 0.5s ease-in-out;
+  -webkit-transform: scale(1.1);
+  transform: scale(1.1);
+}
+.card-img-top {
+  height: 250px;
+  object-fit: contain;
+}

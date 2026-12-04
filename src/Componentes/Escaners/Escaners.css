@@ -1,0 +1,11 @@
+.fondoEscaners {
+  background-color: rgb(12, 3, 110);
+  padding: 20px 0;
+}
+.esc-img {
+  height: 350px;
+  max-width: 80%;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+}
