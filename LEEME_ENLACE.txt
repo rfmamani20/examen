@@ -1,5 +1,1 @@
-EXAMEN FINAL INF-122 - Programacion Web II
-
-Enlace del examen en CodeSandbox:
-(pega aqui el enlace: Share -> Public -> Copy)
 
